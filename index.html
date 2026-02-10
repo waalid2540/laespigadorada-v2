@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Espiga Dorada — Panaderia Mexicana Autentica</title>
+  <meta name="description" content="La Espiga Dorada - Authentic Mexican Bakery in Taylorsville, Utah. El Sabor de Mexico en Cada Mordida.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__brand">
+        <img src="images/logo.jpg" alt="La Espiga Dorada" class="nav__logo">
+        <span class="nav__name">La Espiga Dorada</span>
+      </a>
+
+      <div class="nav__links" id="navLinks">
+        <a href="#cakes" class="nav__link" data-en="Cakes" data-es="Pasteles">Pasteles</a>
+        <a href="#about" class="nav__link" data-en="About" data-es="Nosotros">Nosotros</a>
+        <a href="#menu" class="nav__link" data-en="Menu" data-es="Menu">Menu</a>
+        <a href="#reviews" class="nav__link" data-en="Reviews" data-es="Resenas">Resenas</a>
+        <a href="#order" class="nav__link" data-en="Order" data-es="Ordenar">Ordenar</a>
+        <a href="#contact" class="nav__link" data-en="Contact" data-es="Contacto">Contacto</a>
+      </div>
+
+      <div class="nav__actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Toggle language">EN</button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__inner">
+      <div class="hero__content fade-in">
+        <p class="hero__label" data-en="Authentic Mexican Bakery" data-es="Panaderia Mexicana Autentica">Panaderia Mexicana Autentica</p>
+        <h1 class="hero__title">La Espiga<br>Dorada</h1>
+        <p class="hero__tagline" data-en="The Taste of Mexico in Every Bite" data-es="El Sabor de Mexico en Cada Mordida">El Sabor de Mexico en Cada Mordida</p>
+        <div class="hero__details">
+          <p class="hero__address">2292 W 5400 S, Taylorsville, UT 84129</p>
+          <p class="hero__phone">(801) 809-6512</p>
+        </div>
+        <div class="hero__ctas">
+          <a href="#order" class="btn btn--primary" data-en="Order a Custom Cake" data-es="Ordena un Pastel">Ordena un Pastel</a>
+          <a href="#menu" class="btn btn--outline" data-en="View Menu" data-es="Ver Menu">Ver Menu</a>
+        </div>
+      </div>
+      <div class="hero__media fade-in">
+        <video
+          src="images/pink-cake.mp4"
+          autoplay
+          loop
+          muted
+          playsinline
+          id="heroVideo"
+          class="hero__video"
+        ></video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CAKES SHOWCASE ========== -->
+  <section class="cakes" id="cakes">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label" data-en="Our Creations" data-es="Nuestras Creaciones">Nuestras Creaciones</p>
+        <h2 class="section-title" data-en="Cakes & Specialties" data-es="Pasteles y Especialidades">Pasteles y Especialidades</h2>
+      </div>
+      <div class="cakes__grid">
+        <div class="cakes__item cakes__item--large fade-in">
+          <img src="images/wedding-cake.jpeg" alt="Wedding Cake" loading="lazy">
+          <div class="cakes__overlay">
+            <span class="cakes__name" data-en="Wedding Cakes" data-es="Pasteles de Boda">Pasteles de Boda</span>
+          </div>
+        </div>
+        <div class="cakes__item fade-in">
+          <img src="images/birthday-cake.jpeg" alt="Birthday Cake" loading="lazy">
+          <div class="cakes__overlay">
+            <span class="cakes__name" data-en="Birthday Cakes" data-es="Pasteles de Cumpleanos">Pasteles de Cumpleanos</span>
+          </div>
+        </div>
+        <div class="cakes__item fade-in">
+          <img src="images/tiramisu-cake.jpeg" alt="Tiramisu Cake" loading="lazy">
+          <div class="cakes__overlay">
+            <span class="cakes__name" data-en="Tiramisu" data-es="Tiramisu">Tiramisu</span>
+          </div>
+        </div>
+        <div class="cakes__item fade-in">
+          <img src="images/fruit-tart.jpeg" alt="Fruit Tart" loading="lazy">
+          <div class="cakes__overlay">
+            <span class="cakes__name" data-en="Fruit Tarts" data-es="Tartas de Frutas">Tartas de Frutas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__inner">
+        <div class="about__text fade-in">
+          <p class="section-label" data-en="Our Story" data-es="Nuestra Historia">Nuestra Historia</p>
+          <h2 class="section-title" data-en="A Tradition of Authentic Flavor" data-es="Una Tradicion de Sabor Autentico">Una Tradicion de Sabor Autentico</h2>
+          <p class="about__description" data-en="La Espiga Dorada was born from a family passion for authentic Mexican baking. Every morning, we prepare each piece of bread with the same recipes that have been passed down through generations, using premium ingredients and the love that only a family business can offer. From our freshly baked conchas to our custom celebration cakes, every creation carries the unmistakable taste of Mexico." data-es="La Espiga Dorada nacio de una pasion familiar por la panaderia mexicana autentica. Cada manana, preparamos cada pieza de pan con las mismas recetas que se han transmitido de generacion en generacion, utilizando ingredientes de primera calidad y el amor que solo un negocio familiar puede ofrecer. Desde nuestras conchas recien horneadas hasta nuestros pasteles personalizados para celebraciones, cada creacion lleva el sabor inconfundible de Mexico.">La Espiga Dorada nacio de una pasion familiar por la panaderia mexicana autentica. Cada manana, preparamos cada pieza de pan con las mismas recetas que se han transmitido de generacion en generacion, utilizando ingredientes de primera calidad y el amor que solo un negocio familiar puede ofrecer. Desde nuestras conchas recien horneadas hasta nuestros pasteles personalizados para celebraciones, cada creacion lleva el sabor inconfundible de Mexico.</p>
+        </div>
+        <div class="about__features">
+          <div class="feature fade-in">
+            <div class="feature__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="feature__title" data-en="Traditional Recipes" data-es="Recetas Tradicionales">Recetas Tradicionales</h3>
+            <p class="feature__text" data-en="Authentic recipes passed down through generations of Mexican bakers." data-es="Recetas autenticas transmitidas de generacion en generacion de panaderos mexicanos.">Recetas autenticas transmitidas de generacion en generacion de panaderos mexicanos.</p>
+          </div>
+          <div class="feature fade-in">
+            <div class="feature__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3 class="feature__title" data-en="Freshly Baked" data-es="Recien Horneado">Recien Horneado</h3>
+            <p class="feature__text" data-en="Every item is baked fresh daily, starting before dawn." data-es="Cada producto se hornea fresco diariamente, comenzando antes del amanecer.">Cada producto se hornea fresco diariamente, comenzando antes del amanecer.</p>
+          </div>
+          <div class="feature fade-in">
+            <div class="feature__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3 class="feature__title" data-en="Family Business" data-es="Negocio Familiar">Negocio Familiar</h3>
+            <p class="feature__text" data-en="A family-owned bakery serving our community with heart and pride." data-es="Una panaderia familiar que sirve a nuestra comunidad con corazon y orgullo.">Una panaderia familiar que sirve a nuestra comunidad con corazon y orgullo.</p>
+          </div>
+          <div class="feature fade-in">
+            <div class="feature__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <h3 class="feature__title" data-en="Premium Quality" data-es="Calidad Premium">Calidad Premium</h3>
+            <p class="feature__text" data-en="Only the finest ingredients go into every product we make." data-es="Solo los mejores ingredientes en cada producto que elaboramos.">Solo los mejores ingredientes en cada producto que elaboramos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label" data-en="Our Menu" data-es="Nuestro Menu">Nuestro Menu</p>
+        <h2 class="section-title" data-en="Freshly Baked Every Day" data-es="Horneado Fresco Cada Dia">Horneado Fresco Cada Dia</h2>
+      </div>
+      <div class="menu__tabs fade-in">
+        <button class="menu__tab menu__tab--active" data-tab="pan-dulce">Pan Dulce</button>
+        <button class="menu__tab" data-tab="pasteles" data-en="Cakes" data-es="Pasteles">Pasteles</button>
+        <button class="menu__tab" data-tab="especialidades" data-en="Specialties" data-es="Especialidades">Especialidades</button>
+      </div>
+
+      <div class="menu__content">
+        <div class="menu__panel menu__panel--active" id="panel-pan-dulce">
+          <div class="menu__item fade-in">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Conchas</h3>
+              <p class="menu__item-desc" data-en="Classic Mexican sweet bread with a crunchy shell topping." data-es="Clasico pan dulce mexicano con cubierta crujiente de concha.">Clasico pan dulce mexicano con cubierta crujiente de concha.</p>
+            </div>
+            <span class="menu__item-price">$1.50</span>
+          </div>
+          <div class="menu__item fade-in">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Cuernos</h3>
+              <p class="menu__item-desc" data-en="Buttery, flaky Mexican croissants." data-es="Croissants mexicanos mantecosos y hojaldrados.">Croissants mexicanos mantecosos y hojaldrados.</p>
+            </div>
+            <span class="menu__item-price">$2.00</span>
+          </div>
+          <div class="menu__item fade-in">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Donas</h3>
+              <p class="menu__item-desc" data-en="Soft and fluffy donuts with sweet glaze." data-es="Donas suaves y esponjosas con glaseado dulce.">Donas suaves y esponjosas con glaseado dulce.</p>
+            </div>
+            <span class="menu__item-price">$1.25</span>
+          </div>
+          <div class="menu__item fade-in">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Polvorones</h3>
+              <p class="menu__item-desc" data-en="Traditional Mexican shortbread cookies." data-es="Galletas de mantequilla tradicionales mexicanas.">Galletas de mantequilla tradicionales mexicanas.</p>
+            </div>
+            <span class="menu__item-price">$1.75</span>
+          </div>
+        </div>
+
+        <div class="menu__panel" id="panel-pasteles">
+          <div class="menu__item fade-in">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name" data-en="Tres Leches" data-es="Tres Leches">Tres Leches</h3>
+              <p class="menu__item-desc" data-en="The classic three-milk cake, rich and creamy. Per slice." data-es="El clasico pastel de tres leches, rico y cremoso. Por rebanada.">El clasico pastel de tres leches, rico y cremoso. Por rebanada.</p>
+            </div>
+            <span class="menu__item-price">$4.50</span>
+          </div>
+          <div class="menu__item fade-in">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name" data-en="Birthday Cakes" data-es="Pasteles de Cumpleanos">Pasteles de Cumpleanos</h3>
+              <p class="menu__item-desc" data-en="Custom decorated birthday cakes. Starting price." data-es="Pasteles de cumpleanos decorados a medida. Precio inicial.">Pasteles de cumpleanos decorados a medida. Precio inicial.</p>
+            </div>
+            <span class="menu__item-price">$35.00</span>
+          </div>
+          <div class="menu__item fade-in">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name" data-en="Wedding Cakes" data-es="Pasteles de Boda">Pasteles de Boda</h3>
+              <p class="menu__item-desc" data-en="Elegant multi-tier wedding cakes. Custom pricing." data-es="Elegantes pasteles de boda de varios pisos. Precio personalizado.">Elegantes pasteles de boda de varios pisos. Precio personalizado.</p>
+            </div>
+            <span class="menu__item-price" data-en="Custom" data-es="Consultar">Consultar</span>
+          </div>
+        </div>
+
+        <div class="menu__panel" id="panel-especialidades">
+          <div class="menu__item fade-in">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Empanadas</h3>
+              <p class="menu__item-desc" data-en="Filled turnovers with pineapple, pumpkin, or cream." data-es="Empanadas rellenas de pina, calabaza o crema.">Empanadas rellenas de pina, calabaza o crema.</p>
+            </div>
+            <span class="menu__item-price">$2.50</span>
+          </div>
+          <div class="menu__item fade-in">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">Tiramisu</h3>
+              <p class="menu__item-desc" data-en="Our signature tiramisu cake with Mexican coffee. Per slice." data-es="Nuestro tiramisu especial con cafe mexicano. Por rebanada.">Nuestro tiramisu especial con cafe mexicano. Por rebanada.</p>
+            </div>
+            <span class="menu__item-price">$5.00</span>
+          </div>
+          <div class="menu__item fade-in">
+            <div class="menu__item-info">
+              <h3 class="menu__item-name" data-en="Fruit Tarts" data-es="Tartas de Frutas">Tartas de Frutas</h3>
+              <p class="menu__item-desc" data-en="Fresh seasonal fruit tarts with pastry cream." data-es="Tartas de frutas frescas de temporada con crema pastelera.">Tartas de frutas frescas de temporada con crema pastelera.</p>
+            </div>
+            <span class="menu__item-price">$4.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS ========== -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label" data-en="Testimonials" data-es="Testimonios">Testimonios</p>
+        <h2 class="section-title" data-en="What Our Customers Say" data-es="Lo Que Dicen Nuestros Clientes">Lo Que Dicen Nuestros Clientes</h2>
+      </div>
+      <div class="reviews__grid">
+        <div class="review fade-in">
+          <div class="review__stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="review__text" data-en="The best Mexican bakery in Utah, no doubt! Their conchas are perfectly fluffy and the tres leches is absolutely divine. It reminds me of my grandmother's kitchen in Mexico." data-es="La mejor panaderia mexicana en Utah, sin duda! Sus conchas son perfectamente esponjosas y el tres leches es absolutamente divino. Me recuerda la cocina de mi abuelita en Mexico.">La mejor panaderia mexicana en Utah, sin duda! Sus conchas son perfectamente esponjosas y el tres leches es absolutamente divino. Me recuerda la cocina de mi abuelita en Mexico.</p>
+          <div class="review__author">
+            <span class="review__name">Rosa M.</span>
+            <span class="review__role" data-en="Loyal Customer" data-es="Cliente Fiel">Cliente Fiel</span>
+          </div>
+        </div>
+        <div class="review review--featured fade-in">
+          <div class="review__stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="review__text" data-en="They made the most beautiful wedding cake for our daughter's quincea&ntilde;era. The attention to detail was incredible and the flavor was even better. Everyone at the party asked where we got it!" data-es="Hicieron el pastel mas hermoso para la quincea&ntilde;era de nuestra hija. La atencion al detalle fue increible y el sabor fue aun mejor. Todos en la fiesta preguntaron donde lo conseguimos!">Hicieron el pastel mas hermoso para la quincea&ntilde;era de nuestra hija. La atencion al detalle fue increible y el sabor fue aun mejor. Todos en la fiesta preguntaron donde lo conseguimos!</p>
+          <div class="review__author">
+            <span class="review__name">Carlos G.</span>
+            <span class="review__role" data-en="Featured Customer" data-es="Cliente Destacado">Cliente Destacado</span>
+          </div>
+        </div>
+        <div class="review fade-in">
+          <div class="review__stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#C8952E" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="review__text" data-en="I stop by every Saturday morning for conchas and empanadas. The quality is always consistent and the staff is incredibly friendly. This place is a true gem in Taylorsville!" data-es="Paso cada sabado por la manana por conchas y empanadas. La calidad siempre es consistente y el personal es increiblemente amable. Este lugar es una verdadera joya en Taylorsville!">Paso cada sabado por la manana por conchas y empanadas. La calidad siempre es consistente y el personal es increiblemente amable. Este lugar es una verdadera joya en Taylorsville!</p>
+          <div class="review__author">
+            <span class="review__name">Lupita S.</span>
+            <span class="review__role" data-en="Regular Customer" data-es="Cliente Frecuente">Cliente Frecuente</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ORDER FORM ========== -->
+  <section class="order" id="order">
+    <div class="container">
+      <div class="order__inner">
+        <div class="order__info fade-in">
+          <p class="section-label" data-en="Custom Orders" data-es="Pedidos Personalizados">Pedidos Personalizados</p>
+          <h2 class="section-title" data-en="Request a Custom Cake" data-es="Solicita un Pastel Personalizado">Solicita un Pastel Personalizado</h2>
+          <p class="order__description" data-en="Tell us about your dream cake and we will bring it to life. Fill out the form and we will contact you within 24 hours to discuss the details." data-es="Cuentanos sobre el pastel de tus suenos y nosotros lo haremos realidad. Llena el formulario y te contactaremos dentro de 24 horas para discutir los detalles.">Cuentanos sobre el pastel de tus suenos y nosotros lo haremos realidad. Llena el formulario y te contactaremos dentro de 24 horas para discutir los detalles.</p>
+          <div class="order__contact-info">
+            <p><strong data-en="Call us:" data-es="Llamanos:">Llamanos:</strong> (801) 809-6512</p>
+            <p><strong data-en="Visit us:" data-es="Visitanos:">Visitanos:</strong> 2292 W 5400 S, Taylorsville, UT 84129</p>
+          </div>
+        </div>
+        <form class="order__form fade-in" id="orderForm">
+          <div class="form-group">
+            <input
+              type="text"
+              id="formName"
+              required
+              placeholder="Tu nombre completo"
+              data-en-placeholder="Your full name"
+              data-es-placeholder="Tu nombre completo"
+            >
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <input
+                type="email"
+                id="formEmail"
+                required
+                placeholder="correo@ejemplo.com"
+                data-en-placeholder="email@example.com"
+                data-es-placeholder="correo@ejemplo.com"
+              >
+            </div>
+            <div class="form-group">
+              <input
+                type="tel"
+                id="formPhone"
+                required
+                placeholder="(801) 000-0000"
+                data-en-placeholder="(801) 000-0000"
+                data-es-placeholder="(801) 000-0000"
+              >
+            </div>
+          </div>
+          <div class="form-group">
+            <select id="formCakeType" required>
+              <option value="" disabled selected data-en="Select cake type" data-es="Selecciona tipo de pastel">Selecciona tipo de pastel</option>
+              <option value="birthday" data-en="Birthday Cake" data-es="Pastel de Cumpleanos">Pastel de Cumpleanos</option>
+              <option value="wedding" data-en="Wedding Cake" data-es="Pastel de Boda">Pastel de Boda</option>
+              <option value="quinceanera" data-en="Quincea&ntilde;era Cake" data-es="Pastel de Quincea&ntilde;era">Pastel de Quincea&ntilde;era</option>
+              <option value="tres-leches" data-en="Tres Leches (Full)" data-es="Tres Leches (Completo)">Tres Leches (Completo)</option>
+              <option value="custom" data-en="Custom / Other" data-es="Personalizado / Otro">Personalizado / Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea
+              id="formMessage"
+              rows="5"
+              required
+              placeholder="Describe tu pastel ideal: sabor, tamano, decoracion, fecha del evento..."
+              data-en-placeholder="Describe your ideal cake: flavor, size, decoration, event date..."
+              data-es-placeholder="Describe tu pastel ideal: sabor, tamano, decoracion, fecha del evento..."
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" data-en="Submit Request" data-es="Enviar Solicitud">Enviar Solicitud</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label" data-en="Gallery" data-es="Galeria">Galeria</p>
+        <h2 class="section-title" data-en="A Glimpse of Our Work" data-es="Un Vistazo a Nuestro Trabajo">Un Vistazo a Nuestro Trabajo</h2>
+      </div>
+      <div class="gallery__grid">
+        <div class="gallery__item fade-in">
+          <img src="images/wedding-cake.jpeg" alt="Gallery 1" loading="lazy">
+        </div>
+        <div class="gallery__item fade-in">
+          <img src="images/birthday-cake.jpeg" alt="Gallery 2" loading="lazy">
+        </div>
+        <div class="gallery__item fade-in">
+          <img src="images/tiramisu-cake.jpeg" alt="Gallery 3" loading="lazy">
+        </div>
+        <div class="gallery__item fade-in">
+          <img src="images/fruit-tart.jpeg" alt="Gallery 4" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__info fade-in">
+          <p class="section-label" data-en="Get in Touch" data-es="Contactanos">Contactanos</p>
+          <h2 class="section-title" data-en="Visit Us Today" data-es="Visitanos Hoy">Visitanos Hoy</h2>
+
+          <div class="contact__details">
+            <div class="contact__detail">
+              <h4 data-en="Location" data-es="Ubicacion">Ubicacion</h4>
+              <p>2292 W 5400 S<br>Taylorsville, UT 84129</p>
+            </div>
+            <div class="contact__detail">
+              <h4 data-en="Hours" data-es="Horario">Horario</h4>
+              <p data-en="Mon - Sat: 6:00 AM - 8:00 PM" data-es="Lun - Sab: 6:00 AM - 8:00 PM">Lun - Sab: 6:00 AM - 8:00 PM</p>
+              <p data-en="Sunday: 7:00 AM - 6:00 PM" data-es="Domingo: 7:00 AM - 6:00 PM">Domingo: 7:00 AM - 6:00 PM</p>
+            </div>
+            <div class="contact__detail">
+              <h4 data-en="Phone" data-es="Telefono">Telefono</h4>
+              <p><a href="tel:+18018096512">(801) 809-6512</a></p>
+            </div>
+            <div class="contact__detail">
+              <h4 data-en="Social Media" data-es="Redes Sociales">Redes Sociales</h4>
+              <div class="contact__socials">
+                <a href="https://www.instagram.com/laespigadoradaut" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  <span>@laespigadoradaut</span>
+                </a>
+                <a href="https://www.tiktok.com/@laespigadoradautah" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+                  <span>@laespigadoradautah</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact__map fade-in">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.5!2d-111.9391!3d40.6531!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDM5JzExLjIiTiAxMTHCsDU2JzIwLjgiVw!5e0!3m2!1sen!2sus!4v1"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="La Espiga Dorada Location"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <img src="images/logo.jpg" alt="La Espiga Dorada" class="footer__logo">
+          <p class="footer__name">La Espiga Dorada</p>
+          <p class="footer__tagline" data-en="The Taste of Mexico in Every Bite" data-es="El Sabor de Mexico en Cada Mordida">El Sabor de Mexico en Cada Mordida</p>
+        </div>
+        <div class="footer__links">
+          <h4 data-en="Quick Links" data-es="Enlaces Rapidos">Enlaces Rapidos</h4>
+          <a href="#cakes" data-en="Cakes" data-es="Pasteles">Pasteles</a>
+          <a href="#about" data-en="About" data-es="Nosotros">Nosotros</a>
+          <a href="#menu" data-en="Menu" data-es="Menu">Menu</a>
+          <a href="#order" data-en="Order" data-es="Ordenar">Ordenar</a>
+          <a href="#contact" data-en="Contact" data-es="Contacto">Contacto</a>
+        </div>
+        <div class="footer__hours">
+          <h4 data-en="Hours" data-es="Horario">Horario</h4>
+          <p data-en="Mon - Sat: 6:00 AM - 8:00 PM" data-es="Lun - Sab: 6:00 AM - 8:00 PM">Lun - Sab: 6:00 AM - 8:00 PM</p>
+          <p data-en="Sunday: 7:00 AM - 6:00 PM" data-es="Domingo: 7:00 AM - 6:00 PM">Domingo: 7:00 AM - 6:00 PM</p>
+        </div>
+        <div class="footer__social">
+          <h4 data-en="Follow Us" data-es="Siguenos">Siguenos</h4>
+          <div class="footer__social-links">
+            <a href="https://www.instagram.com/laespigadoradaut" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@laespigadoradautah" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+            </a>
+            <a href="tel:+18018096512" aria-label="Phone">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 La Espiga Dorada. <span data-en="All rights reserved." data-es="Todos los derechos reservados.">Todos los derechos reservados.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
